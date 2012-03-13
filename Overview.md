@@ -42,7 +42,7 @@ The first point is valid for one or more sets; points 2 and 3 however would requ
 
 # Use Cases
 
-A primary use case for comparison of two output files is for scenarios in which many occurrences of valid matches exist, but these are disguised by numerous discrepancies between the strings or words being compared. In this case, the Link Specification would need to be optimised by applying one or more [transformation functions](http://www.assembla.com/spaces/silk/wiki/Transformations) in order to get the compared strings into a similar state.
+A primary use case for comparison of two output files is for scenarios in which many occurrences of valid matches exist, but these are disguised by numerous discrepancies between the strings or words being compared. In this case, the Link Specification would need to be optimised by applying one or more [transformation functions](http://www.assembla.com/spaces/silk/wiki/Transformation) in order to get the compared strings into a similar state.
 
 Iterating through a series of transformation changes might show a trend in the increase of confidence scores between shared matches. Being able to identify this trend between job runs could help a user track improvement and avoid instances where a transformation change leads to a decrease of confidence score values. A view of how confidence scores differ between shared matches would provide this.
 
