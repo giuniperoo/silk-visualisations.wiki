@@ -56,7 +56,7 @@ Good visual tooling is founded on a need for specific information which can be b
 
 Were the presented visualisations to be integrated into [Silk Workbench](http://www.assembla.com/spaces/silk/wiki/Silk_Workbench), the amended workflow might resemble the diagram below, in which the user has the option to inspect a visual representation of the data in tandem with individual links.
 
-[image]
+![Diagram of Workbench amended workflow](http://cloud.github.com/downloads/tgiunipero/silk-visualisations/workbench_amended_workflow.png)
 
 # Future Work
 
@@ -78,7 +78,7 @@ The visualisations themselves can be improved. In hindsight, the “rainbow effe
 
 Edward Tufte, in his book, [The Visual Display of Quantitative Information](http://www.edwardtufte.com/tufte/books_vdqi), provides examples of bar chart and scatterplot redesign, in which the data-ink ratio is maximised, and minor changes to conventional representations are invoked to provide additional statistical information. For example, the scatterplot axes could be modified to indicate confidence score ranges for the two files (shown below). The [five-number summary](http://en.wikipedia.org/wiki/Five-number_summary) could also be represented through minor shifts in the lines drawn for each axis.
 
-[image]
+![Image of scatterplot axes as ranges](http://cloud.github.com/downloads/tgiunipero/silk-visualisations/scatterplot-ranges.png)
 
 Finally, an assessment of the visualisations’ graphical integrity would be recommended. There is a possible point of confusion surrounding the interpretation of the rotated histogram. The processing task for this model involves comparing the matches of a given row from File 1 with all of the matches from File 2. This task is then repeated in the direction of File 2 to File 1. A “shared match” occurs when the source and target URIs are identical between files. Shared matches are therefore counted twice: once for each file occurrence. Because of this, the ratio between red and blue areas and the purple area is misleading: if the user assumes that the visualisation shows a comparison of “all shared matches to all independent matches occurring in two files,” he or she will misinterpret the graphic. As such, this model comes close to violating Tufte’s rule that data representation should not be misleading. This is more formally expressed as the "Lie Factor":
 
