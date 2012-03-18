@@ -1,0 +1,1 @@
+This project was developed by Troy Giunipero `[giunipero at gmail]` as the basis for an MSc thesis at the [School of Informatics](http://www.ed.ac.uk/schools-departments/informatics) at the University of Edinburgh.
