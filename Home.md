@@ -5,7 +5,7 @@ In the spirit of the Semantic Web, this project is implemented as a web applicat
 A working example of the project can be found at: [http://silk-visualisations.appspot.com/](http://silk-visualisations.appspot.com/)
 
 * [Overview](/tgiunipero/silk-visualisations/wiki/Overview)
-* Visual Models
+* [Visual Models](/tgiunipero/silk-visualisations/wiki/Visual-Models)
 * System Architecture
 * Evaluation
 * Scalability
