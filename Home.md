@@ -7,6 +7,6 @@ A working example of the project can be found at: [http://silk-visualisations.ap
 * [Overview](/tgiunipero/silk-visualisations/wiki/Overview)
 * [Visual Models](/tgiunipero/silk-visualisations/wiki/Visual-Models)
 * [System Architecture](/tgiunipero/silk-visualisations/wiki/System-Architecture)
-* Evaluation
+* [Evaluation](/tgiunipero/silk-visualisations/wiki/Evaluation)
 * Scalability
 * [About](/tgiunipero/silk-visualisations/wiki/About/)
