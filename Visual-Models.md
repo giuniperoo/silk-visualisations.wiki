@@ -189,4 +189,4 @@ On-hover functionality is implemented in the scatterplot as an AJAX call to the 
 1. The `DataServlet` sends the URIs to the client; the `getMatches` function receives them and calls the Processing file’s `displayMatches` function.
 1. The `displayMatches` function renders the URIs in the upper left corner of the canvas.
 
-See Also: [Overview](/tgiunipero/silk-visualisations/wiki/Overview), [System Architecture](/tgiunipero/silk-visualisations/wiki/System-Architecture), [Evaluation](/tgiunipero/silk-visualisations/wiki/Evaluation), [Scalability](/tgiunipero/silk-visualisations/wiki/Scalability)
+**See Also:** [Overview](/tgiunipero/silk-visualisations/wiki/Overview), [System Architecture](/tgiunipero/silk-visualisations/wiki/System-Architecture), [Evaluation](/tgiunipero/silk-visualisations/wiki/Evaluation), [Scalability](/tgiunipero/silk-visualisations/wiki/Scalability)
