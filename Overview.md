@@ -85,3 +85,5 @@ Finally, an assessment of the visualisations’ graphical integrity would be rec
 > _Lie Factor = (size of effect shown in graphic) / (size of effect in data)_
 
 in which the graphic distorts an effect taken from the data. Further usability studies could target this issue, and a possible remedy would be to include a functional description of the visualisation within the interface.
+
+**See Also:** [Visual Models](/tgiunipero/silk-visualisations/wiki/Visual-Models), [System Architecture](/tgiunipero/silk-visualisations/wiki/System-Architecture), [Evaluation](/tgiunipero/silk-visualisations/wiki/Evaluation), [Scalability](/tgiunipero/silk-visualisations/wiki/Scalability)
