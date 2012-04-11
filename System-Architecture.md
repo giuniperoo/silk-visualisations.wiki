@@ -58,3 +58,5 @@ The server-side is primarily responsible for handling data: parsing, storing, pa
    * prepare all data in JSON format
 
 * **RdfPrefixMap:** This class is an extended HashMap that stores RDF namespace prefixes as key-value pairs. It is used for the on-hover effect in the scatterplot to make a best-effort attempt to replace the full URI with an RDF namespace prefix. `RdfPrefixMap` stores 100 popular namespaces, according to: <http://richard.cyganiak.de/blog/2011/02/top-100-most-popular-rdf-namespace-prefixes/>.
+
+**See Also:** [Overview](/tgiunipero/silk-visualisations/wiki/Overview), [Visual Models](/tgiunipero/silk-visualisations/wiki/Visual-Models), [Evaluation](/tgiunipero/silk-visualisations/wiki/Evaluation), [Scalability](/tgiunipero/silk-visualisations/wiki/Scalability)
