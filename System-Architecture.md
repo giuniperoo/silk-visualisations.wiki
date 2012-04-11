@@ -8,7 +8,7 @@ The client-side is responsible for the user interface, including the Processing 
 
 ## Visualisations
 
-The implementation of the 3 visual models is discussed in [Visual Models](https://github.com/tgiunipero/silk-visualisations/wiki/Visual-Models/).
+The implementation of the 3 visual models is discussed in [Visual Models](/tgiunipero/silk-visualisations/wiki/Visual-Models).
 
 ## User Interface
 
