@@ -17,3 +17,5 @@ Finally, the scatterplot provides a clear representation of the mentioned “uni
 ![Sketch 3](https://github.com/downloads/tgiunipero/silk-visualisations/sketch3-eval.png)
 
 The above images suggest that useful information can be gathered from the data as well. For example, if there were relatively few supermarkets within a 5 km radius of venues, but the number jumped significantly between 5 and 10 km, this would become clear through use of the visualisations, as the confidence score is directly proportional to distance.
+
+**See Also:** [Overview](/tgiunipero/silk-visualisations/wiki/Overview), [Visual Models](/tgiunipero/silk-visualisations/wiki/Visual-Models), [System Architecture](/tgiunipero/silk-visualisations/wiki/System-Architecture), [Scalability](/tgiunipero/silk-visualisations/wiki/Scalability)
